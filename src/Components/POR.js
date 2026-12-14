@@ -5,9 +5,19 @@ import "./style/hoverEffect.css";
 const pors = [
   {
     company: "IIT Kanpur",
+    title: "Teaching Assistant",
+    location: "Kanpur",
+    duration: "Jan 2026 – present",
+    description: [
+      "Infrastucture Engineering and Management lab",
+      "ESO208 - Computational Methods in Engineering",
+    ],
+  },
+  {
+    company: "IIT Kanpur",
     title: "Student Nominee – DPGC",
     location: "Kanpur",
-    duration: "Sep 2025 – Present",
+    duration: "Sept 2025 – Aug 2026",
     description: [
       "DPGC stand for Departmental Post Graduate Committee",
       "Helping peers with their academic problems",
@@ -15,9 +25,9 @@ const pors = [
   },
   {
     company: "IIT Kanpur",
-    title: "Teaching Assistant – FSC",
+    title: "Member – FSC",
     location: "Kanpur",
-    duration: "Jul 2025 – Present",
+    duration: "Aug 2025 – Dec 2025",
     description: [
       "FSC stand for Faculty Search Council",
       "Finding researcher that can be faculty at IIT Kanpur",
@@ -27,7 +37,7 @@ const pors = [
     company: "IIT Tirupati",
     title: "Event Manager – Scribbles",
     location: "Tirupati",
-    duration: "Jul 2024 – May 2025",
+    duration: "Aug 2024 – May 2025",
     description: [
       "Writing Club of IIT Tirupati",
       "Planning and managing all the events of the club",
@@ -37,10 +47,10 @@ const pors = [
     company: "IIT Tirupati",
     title: "Co Coordinator – Aranya",
     location: "Tirupati",
-    duration: "Jun 2022 – Nov 2023",
+    duration: "Jun 2022 – Dec 2023",
     description: [
       "Adventure club of IIT Tirupati",
-      "Handle Treks, in-campus actacities",
+      "Handle Treks, in-campus activities",
     ],
   },
 ];
